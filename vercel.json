@@ -1,0 +1,18 @@
+{
+  "installCommand": "node -v",
+  "buildCommand": "node unpack.mjs",
+  "outputDirectory": "_dist",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "headers": [
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
+  ]
+}
